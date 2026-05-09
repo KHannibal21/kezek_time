@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Kezek Time",
+    "slug": "kezek_time",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/kezek-time_icon.png",
+    "scheme": "kezektime",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/kezek-time_icon.png",
+        "backgroundImage": "./assets/images/kezek-time_icon.png",
+        "monochromeImage": "./assets/images/kezek-time_icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.khannibal.kezek_time"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/kezek-time_icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/kezek-time_icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1591459e-b6d4-4ab6-b017-7e7d59a86292"
+      }
+    }
+  }
+}
